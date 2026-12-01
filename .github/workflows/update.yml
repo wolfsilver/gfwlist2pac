@@ -26,6 +26,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: JinnLynn/genpac
+          ref: v2.0.1
           path: genpac
           # ref: '1223b93d6a3c24830e493325d64505911d1bc8bd'
 
