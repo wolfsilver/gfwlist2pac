@@ -1,4 +1,4 @@
-// Last Modified: Tue Dec 29 02:34:40 UTC 2026
+// Last Modified: Wed Dec 30 00:56:07 UTC 2026
 
 var proxy = 'SOCKS5 127.0.0.1:1080; SOCKS 127.0.0.1:1080; DIRECT;';
 var rules = [
